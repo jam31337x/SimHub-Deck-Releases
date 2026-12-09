@@ -2,13 +2,13 @@
 
 SimHub Deck is a SimHub plugin and Stream Deck layout for sim racing. It puts live car information and a few driving controls on a Stream Deck+, can light a supported MOZA wheel, and can show the song playing on another PC.
 
-The download on this page is the public installer, **1.5.80**.
+The download on this page is the public installer, **1.5.90**.
 
 ## Download
 
-[Download SimHub Deck 1.5.80](https://github.com/jam31337x/SimHub-Deck-Releases/releases/download/1.5.80/SimHubDeck-Setup-1.5.80.zip)
+[Download SimHub Deck 1.5.90](https://github.com/jam31337x/SimHub-Deck-Releases/releases/download/1.5.90/SimHubDeck-Setup-1.5.90.zip)
 
-Release page: [SimHub Deck 1.5.80](https://github.com/jam31337x/SimHub-Deck-Releases/releases/tag/1.5.80)
+Release page: [SimHub Deck 1.5.90](https://github.com/jam31337x/SimHub-Deck-Releases/releases/tag/1.5.90)
 
 Unzip the whole folder, then run `SimHubDeck-Setup.exe`. Discord cannot attach this zip. The grey Source code links on the release are empty GitHub archives, not the plugin.
 
