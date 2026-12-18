@@ -2,13 +2,13 @@
 
 SimHub Deck is a SimHub plugin and Stream Deck layout for sim racing. It puts live car information and a few driving controls on a Stream Deck+, can light a supported MOZA wheel, and can show the song playing on another PC.
 
-The download on this page is the public installer, **1.5.90**.
+The download on this page is the public installer, **1.7.0**.
 
 ## Download
 
-[Download SimHub Deck 1.5.90](https://github.com/jam31337x/SimHub-Deck-Releases/releases/download/1.5.90/SimHubDeck-Setup-1.5.90.zip)
+[Download SimHub Deck 1.7.0](https://github.com/jam31337x/SimHub-Deck-Releases/releases/download/1.7.0/SimHubDeck-Setup-1.7.0.zip)
 
-Release page: [SimHub Deck 1.5.90](https://github.com/jam31337x/SimHub-Deck-Releases/releases/tag/1.5.90)
+Release page: [SimHub Deck 1.7.0](https://github.com/jam31337x/SimHub-Deck-Releases/releases/tag/1.7.0)
 
 Unzip the whole folder, then run `SimHubDeck-Setup.exe`. Discord cannot attach this zip. The grey Source code links on the release are empty GitHub archives, not the plugin.
 
@@ -52,7 +52,7 @@ Support can check for an update, export settings, and restore a backup. The back
 
 - A Windows PC with SimHub. Setup asks for 9.6 or newer and recommends 9.12.
 - An Elgato Stream Deck+ for the deck pages.
-- For MOZA wheel lights and force-feedback presets, install [AZOM 1.5.7](https://github.com/giantorth/AZOM/releases/tag/v1.5.7) yourself. Setup detects it and does not download or replace it.
+- For MOZA wheel lights and force-feedback presets, install [AZOM 1.5.7 or newer](https://github.com/giantorth/AZOM/releases) yourself. Setup detects it and does not download or replace it.
 - Keep MOZA Pit House closed while AZOM is using the base. They share the same port.
 
 A direct-drive base can move hard. If the base is in a bad state, switch it off and on at the power supply. Do not expect Deck to reconnect it for you.
@@ -61,7 +61,7 @@ A direct-drive base can move hard. If the base is in a bad state, switch it off 
 
 - The deck says OFFLINE: open the Stream Deck app, then SimHub Deck, Controls.
 - A key says Needs setup: that game has no keyboard key for the action, or the key has not been learned. Deck does not invent one.
-- The wheel lights stay dark: the base is off, Pit House has the port, or the installed AZOM build is newer than 1.5.7 and has not passed the safety check. Blank lights are the safe result.
+- The wheel lights stay dark: the base is off, Pit House has the port, or the installed AZOM build has not passed the safety check. Blank lights are the safe result.
 - Force feedback numbers are percents you set. They are not measured newton-metres, and a missing clip reading is not zero.
 
 Deck does not support every wheel, pedal set, or game. Profiles you can install are not the same as a checked control or a live telemetry field in every title.
@@ -91,7 +91,7 @@ Built by MJ Systems / InGamingX. In SimHub the name is **SimHub Deck**.
 
 - Local development may include an ETS2 Stream Deck **CONDITION** page with large engine/gearbox/cabin/chassis/wheels/trailer wear and cargo-damage percentages on the keys (not dials). That page is not in the public 1.5.40 installer.
 - There is no MOZA firmware-update mode.
-- This PC’s local AZOM is 1.6.3 with Deck’s compatibility patch. A later local AZOM file is accepted only when the same safety-method contracts still match. The public installer still expects you to install AZOM 1.5.7 yourself. Setup does not download or replace it.
+- This PC’s local AZOM is 1.7.9 with Deck’s compatibility patch. A later local AZOM file is accepted only when the same safety-method contracts still match. The public installer expects you to install AZOM 1.5.7 or newer yourself. Setup does not download or replace it.
 - Local development keeps one generated Stream Deck profile per game. ETS2 suspension and camera chords on this PC use Shift+letter so they do not share Numpad keys with windows, debug or quick-select. That bind change is not in the public 1.5.40 installer.
 
 These are not promises of the 1.5.40 zip:
